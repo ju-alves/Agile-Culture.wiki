@@ -1,1 +1,1 @@
-Welcome to the Agile-Culture wiki!
+Essa página é destinada a concentrar conteúdos sobre Cultura Ágil e práticas adotadas pela Rock
