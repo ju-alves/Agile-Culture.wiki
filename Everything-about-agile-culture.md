@@ -1,0 +1,1 @@
+[Apresentação completa sobre as bases de uma Cultura Ágil](https://docs.google.com/presentation/d/18DjrYJAEB5WOtWh0VqZ_GCQ19iVwYkRVYRxl8q-Cw68/edit?usp=sharing)
